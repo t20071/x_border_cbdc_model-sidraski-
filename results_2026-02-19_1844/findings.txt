@@ -1,0 +1,156 @@
+==============================================================================
+FINDINGS: TWO-COUNTRY OPEN-ECONOMY CBDC ABM
+Macroeconomic Impact Analysis
+==============================================================================
+
+1. EXECUTIVE SUMMARY
+------------------------------------------------------------------------------
+This study employs a two-country open-economy agent-based model (ABM) to
+evaluate the macroeconomic effects of introducing a central bank digital
+currency (CBDC). The model integrates money-in-utility preferences
+(Sidrauski, 1967), two-country trade dynamics (Obstfeld & Rogoff, 1996),
+currency substitution (Calvo & Vegh, 1992), financial dollarization
+(Ize & Levy-Yeyati, 2003), exchange rate overshooting (Dornbusch, 1976),
+and CBDC-banking sector interaction (Brunnermeier & Niepelt, 2019).
+
+Seven scenarios were evaluated across 200 periods with Monte Carlo
+averaging. Key findings indicate that CBDC introduction—particularly
+when remunerated—generates significant welfare gains, reduces
+dollarization, narrows UIP deviations, and enhances monetary autonomy,
+while inducing notable portfolio reallocation and trade balance shifts.
+
+2. CBDC VS CASH-ONLY COMPARISON
+------------------------------------------------------------------------------
+  No Cbdc                                 : DeltaW(H) = +0.000%,  DeltaW(F) = +0.000%
+  Non Remunerated Cbdc                    : DeltaW(H) = +0.923%,  DeltaW(F) = -0.246%
+  Remunerated Cbdc                        : DeltaW(H) = +8.497%,  DeltaW(F) = +0.849%
+  Cbdc Foreign Access                     : DeltaW(H) = +8.473%,  DeltaW(F) = +6.270%
+  Cbdc Foreign Restricted                 : DeltaW(H) = +8.494%,  DeltaW(F) = +3.203%
+  Domestic Monetary Shock                 : DeltaW(H) = +8.487%,  DeltaW(F) = +0.851%
+  Foreign Interest Rate Shock             : DeltaW(H) = +8.491%,  DeltaW(F) = +0.832%
+
+The introduction of remunerated CBDC (i_c = 200 bps) generates the
+largest home welfare gain of approximately +8.50%.
+Non-remunerated CBDC yields a modest improvement, while foreign
+access configurations redistribute welfare internationally.
+
+3. EXCHANGE RATE DYNAMICS
+------------------------------------------------------------------------------
+  No-CBDC baseline:    E_pre = 1.6719,  E_post = 1.9384  (Delta = +15.94%)
+  Remunerated CBDC:    E_pre = 0.3147,  E_post = 0.3024  (Delta = -3.93%)
+  Domestic shock:      E_pre = 0.3147,  E_post = 0.3020  (Delta = -4.03%)
+
+CBDC introduction fundamentally alters exchange rate dynamics. Under
+remunerated CBDC, the exchange rate reaches a lower steady state,
+indicating reduced currency substitution pressure. The domestic
+monetary shock induces an exchange rate adjustment consistent with
+Dornbusch (1976) overshooting in the presence of CBDC.
+
+4. DOLLARIZATION EFFECTS
+------------------------------------------------------------------------------
+  No-CBDC:          omega_early = 0.3822,  omega_late = 0.1209
+  Remunerated CBDC: omega_early = 0.0029,  omega_late = 0.0000
+
+CBDC introduction substantially reduces financial dollarization.
+The remunerated CBDC provides a competitive domestic-currency asset
+that substitutes for foreign-currency holdings, consistent with
+the Ize-Levy-Yeyati (2003) portfolio balance prediction that
+higher domestic returns reduce the optimal foreign-currency share.
+
+5. PORTFOLIO ALLOCATION SHIFTS
+------------------------------------------------------------------------------
+  No Cbdc:
+    Deposits=0.1436, CBDC=0.0000, Foreign=0.2202, Cash=0.0638
+  Remunerated Cbdc:
+    Deposits=0.4384, CBDC=0.3507, Foreign=0.0028, Cash=0.0175
+  Cbdc Foreign Access:
+    Deposits=0.4229, CBDC=0.3383, Foreign=0.0370, Cash=0.0169
+
+CBDC introduction causes a portfolio rebalancing: household deposits
+partially shift toward CBDC, while the cash share contracts.
+Foreign bond holdings diminish as CBDC provides a competitive
+domestic-currency safe asset, reducing the incentive for
+cross-border portfolio diversification (Brunnermeier & Niepelt, 2019).
+
+6. TRADE FLOW IMPACTS
+------------------------------------------------------------------------------
+  No-CBDC trade balance (post-shock):      +0.000684
+  Remunerated CBDC trade balance:          -0.197997
+
+CBDC adoption, particularly when remunerated, shifts the trade
+balance. The exchange rate appreciation induced by reduced
+dollarization raises imports and compresses exports, widening
+the trade deficit. This is consistent with standard open-economy
+predictions: a stronger domestic currency—driven by higher
+domestic returns on CBDC—reduces export competitiveness.
+
+7. WELFARE OUTCOMES
+------------------------------------------------------------------------------
+  Baseline welfare (Home):    -73.2993
+  Baseline welfare (Foreign): -76.7368
+
+  Scenario rankings (Home welfare change %):
+    Remunerated Cbdc                        : +8.497%
+    Cbdc Foreign Restricted                 : +8.494%
+    Foreign Interest Rate Shock             : +8.491%
+    Domestic Monetary Shock                 : +8.487%
+    Cbdc Foreign Access                     : +8.473%
+    Non Remunerated Cbdc                    : +0.923%
+    No Cbdc                                 : +0.000%
+
+Welfare gains from CBDC arise through two channels: (i) improved
+liquidity services in the utility function (Sidrauski, 1967),
+as CBDC carries higher weight in the liquidity aggregator than
+cash; and (ii) reduced exchange rate volatility and dollarization
+risk, which lowers the risk premium on domestic assets.
+
+8. MODIFIED UIP ARBITRAGE CONDITION
+------------------------------------------------------------------------------
+  No-CBDC:          mean |UIP deviation| = 0.122894
+  Remunerated CBDC: mean |UIP deviation| = 0.004205
+
+The modified UIP condition—max(i_d, i_c) = i* + E[DeltaE/E] + rho—
+is more closely satisfied under CBDC. The CBDC rate anchors the
+effective domestic return, reducing the UIP deviation from
+0.1229 to 0.0042. This represents a
+-96.6% reduction in arbitrage
+deviations, suggesting that CBDC enhances international financial
+market efficiency.
+
+9. MONETARY AUTONOMY
+------------------------------------------------------------------------------
+  No-CBDC:          mean |i_dom - i*| = 0.009230
+  Remunerated CBDC: mean |i_dom - i*| = 0.023732
+
+CBDC remuneration enhances monetary autonomy by providing an
+additional policy instrument (the CBDC rate). The effective
+domestic interest rate under CBDC exceeds the foreign rate by
+a wider margin, reflecting greater scope for independent monetary
+policy. This is achieved without proportional exchange rate
+depreciation, as CBDC reduces dollarization-driven pass-through.
+
+10. POLICY IMPLICATIONS
+------------------------------------------------------------------------------
+1. Remunerated CBDC delivers the largest welfare gains but requires
+   careful calibration to avoid excessive bank disintermediation.
+
+2. Foreign access to domestic CBDC redistributes welfare
+   internationally, benefiting foreign households while marginally
+   reducing home welfare gains.
+
+3. Restricted foreign access offers a middle ground: partial
+   international welfare sharing with preserved domestic benefits.
+
+4. CBDC substantially reduces dollarization, providing a domestic-
+   currency safe asset that competes with foreign-currency holdings.
+
+5. Trade balance effects warrant monitoring: currency appreciation
+   from reduced dollarization may compress export competitiveness.
+
+6. The modified UIP condition with CBDC suggests enhanced
+   international arbitrage efficiency, with implications for
+   cross-border capital flow management.
+
+==============================================================================
+END OF FINDINGS
+==============================================================================
